@@ -60,6 +60,11 @@
   </content_rating>
 
   <releases>
+    <release version="0.7.3-beta.1" date="2026-12-27">
+      <description>
+        <p>Packages the upstream Savage Wind 0.7.3 (0.7.3-beta.1) AppImage release.</p>
+      </description>
+    </release>
     <release version="0.5.0-alpha.5" date="2026-11-09">
       <description>
         <p>Packages the upstream Savage Wind Alpha 5 (0.5.0-alpha.5) AppImage release.</p>

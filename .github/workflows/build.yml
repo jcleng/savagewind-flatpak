@@ -24,7 +24,7 @@ on:
         default: true
 
 env:
-  SAVAGEWIND_VERSION: "0.5.0-alpha.5"
+  SAVAGEWIND_VERSION: "0.7.3-beta.1"
   APP_ID: com.revivedx.SavageWind
 
 jobs:
@@ -291,7 +291,7 @@ jobs:
             echo "| 项 | 值 |"
             echo "|---|---|"
             echo "| 应用 ID | \`${APP_ID}\` |"
-            echo "| 上游版本 | Savage Wind **${SAVAGEWIND_VERSION}** (Alpha 5) |"
+            echo "| 上游版本 | Savage Wind **${SAVAGEWIND_VERSION}** |"
             echo "| 运行时 | org.freedesktop.Platform 25.08 |"
             echo "| 构建来源 | 上游官方 AppImage 解包封装 |"
             echo ""

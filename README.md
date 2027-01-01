@@ -110,9 +110,9 @@ flatpak run --env=SAVAGEWIND_GPU=1 com.revivedx.SavageWind
 | 项目 | 值 |
 |---|---|
 | 应用 ID | `com.revivedx.SavageWind` |
-| 上游版本 | Savage Wind **0.5.0-alpha.5** (Alpha 5) |
+| 上游版本 | Savage Wind **0.7.3-beta.1** (0.7.3) |
 | 运行时 | `org.freedesktop.Platform` 25.08 |
-| 构建来源 | 上游官方 `Savage_Wind-0.5.0-alpha.5-x86_64.AppImage` |
+| 构建来源 | 上游官方 `Savage_Wind-0.7.3-beta.1-x86_64.AppImage` |
 
 升级上游版本需要修改两处：
 1. `com.revivedx.SavageWind.yaml` 里 `sources[].url` 的版本号和 `sha256`
@@ -202,7 +202,7 @@ Flatpak 沙箱里这些路径**全部不存在**（`/usr` 是只读 runtime、`/
 
 ## 为什么这样做（可行性依据）
 
-封装前对官方 AppImage 0.5.0-alpha.5 做了实际拆包分析：
+封装时对官方 AppImage 0.7.3-beta.1 做了实际拆包分析：
 
 | 检查项 | 结果 | 影响 |
 |---|---|---|

@@ -211,8 +211,8 @@ modules:
 
     sources:
       - type: file
-        url: https://github.com/Revivedx/SavageWindRecomp/releases/download/v0.5.0-alpha.5/Savage_Wind-0.5.0-alpha.5-x86_64.AppImage
-        sha256: 6200777861a3e8949c9edc7a73d6b678ceaea0519a13e8a1baebbfb755586ae2
+        url: https://github.com/Revivedx/SavageWindRecomp/releases/download/v0.7.3-beta.1/Savage_Wind-0.7.3-beta.1-x86_64.AppImage
+        sha256: e1ab3865f189cce495537f72788e65110f2f1e86ce3eab296916be944aa3825b
         dest-filename: SavageWind.appimage
       - type: file
         path: icons/com.revivedx.SavageWind.png
